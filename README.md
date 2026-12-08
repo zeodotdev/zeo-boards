@@ -1,5 +1,8 @@
 # Zeo Boards
 
+> [!WARNING]
+> **This project is no longer maintained.** This repository is kept for reference only — no further updates, bug fixes, or support are planned.
+
 This is a repo of boards made with zeo made by the team and submitted by users.
 
 - demo_board: The board made in the [walkthrough](https://youtu.be/U7OuzNha7m4?si=L84EUU4cbVrLih4U)
